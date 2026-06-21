@@ -1,0 +1,13 @@
+# Never commit real credentials
+migration/config.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs from running the scripts
+*.log
+
+# Editor/OS noise
+.vscode/
+.DS_Store

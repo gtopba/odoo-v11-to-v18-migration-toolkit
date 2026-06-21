@@ -1,0 +1,14 @@
+; Copy this file to config.ini and fill in real credentials.
+; config.ini is read by lib/xmlrpc_client.py and is never committed/printed.
+
+[v11_source]
+url = http://your-v11-host:8069
+db =
+username =
+password =
+
+[v18_target]
+url = http://localhost:8069
+db =
+username = admin
+password =
